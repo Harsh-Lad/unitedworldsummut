@@ -12,9 +12,9 @@ export const dubaiSummit = {
   organiser: "United Gate One",
   mediaPartner: "Bharat 24",
   city: "Dubai, United Arab Emirates",
-  dateLabel: "30th December 2026 to 9th January 2027",
-  startDate: "2026-12-01",
-  endDate: "2026-12-10",
+  dateLabel: "2nd January 2027 to 30th January 2027",
+  startDate: "2027-01-02",
+  endDate: "2027-01-30",
   /** Package length: 2 nights / 3 days. Last arrival day keeps the stay inside the event window. */
   stayNights: 2,
   contactEmail: "info@unitedgateone.com",
@@ -72,7 +72,7 @@ export function getArrivalDates(): { value: string; label: string }[] {
       x.toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "UTC" });
     dates.push({
       value: d.toISOString().slice(0, 10),
-      label: `${fmt(d)} to ${fmt(checkout)} 2026`,
+      label: `${fmt(d)} to ${fmt(checkout)} 2027`,
     });
   }
   return dates;
