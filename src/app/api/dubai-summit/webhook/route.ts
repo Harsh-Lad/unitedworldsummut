@@ -46,7 +46,7 @@ export async function POST(req: Request) {
     const order = await fetchOrder(paymentEntity.order_id);
 
     // Only handle orders created by the Dubai booking flow.
-    if (order.notes?.event !== "UES 2026 Dubai") {
+    if (order.notes?.event !== "UES 2027 Dubai") {
       return NextResponse.json({ ok: true, ignored: true });
     }
 

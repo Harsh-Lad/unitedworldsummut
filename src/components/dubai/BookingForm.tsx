@@ -144,7 +144,7 @@ export default function BookingForm() {
       description: `${dubaiSummit.name}, Dubai: ${data.delegates} delegate${data.delegates > 1 ? "s" : ""}`,
       image: `${window.location.origin}/dubai/ugo-logo.png`,
       prefill: order.prefill,
-      notes: { booking: "UES 2026 Dubai" },
+      notes: { booking: "UES 2027 Dubai" },
       theme: { color: "#a01118" },
       handler: async (resp: RazorpaySuccess) => {
         setStatus("verifying");

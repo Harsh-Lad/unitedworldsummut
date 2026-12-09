@@ -57,7 +57,7 @@ const overview = [
   {
     icon: Users,
     title: "The Dubai Edition",
-    text: "United Gate One convenes the United Economic Summit 2026 in Dubai: a high-level strategic forum for dialogue, international engagement, sustainable economic growth and cross-border collaboration.",
+    text: "United Gate One convenes the United Economic Summit 2027 in Dubai: a high-level strategic forum for dialogue, international engagement, sustainable economic growth and cross-border collaboration.",
   },
   {
     icon: Globe,
@@ -132,7 +132,7 @@ const packageCards = [
   { src: "/dubai/flight.webp", icon: Plane, title: "Return Air Ticket", text: "Return economy airfare from India to Dubai." },
   { src: "/dubai/hotel-pool.webp", icon: Hotel, title: "2 Nights / 3 Days Stay", text: "Accommodation at a 4 or 5 star hotel in Dubai." },
   { src: "/dubai/desert-caravan.webp", icon: Compass, title: "Dubai Tour & Desert Safari", text: "A guided Dubai city tour and an evening in the Arabian desert." },
-  { src: "/dubai/conference.webp", icon: Ticket, title: "Summit Entry", text: "Entry to the United Economic Summit 2026, Dubai." },
+  { src: "/dubai/conference.webp", icon: Ticket, title: "Summit Entry", text: "Entry to the United Economic Summit 2027, Dubai." },
 ];
 
 const desertStrip = [
@@ -214,7 +214,7 @@ export default function DubaiSummitContent() {
             >
               United Economic
               <br />
-              Summit <span className="text-gold-400">2026</span>
+              Summit <span className="text-gold-400">2027</span>
             </motion.h1>
 
             <motion.p

@@ -1,6 +1,6 @@
-# UES 2026 Dubai: Booking, Payments and Emails
+# UES 2027 Dubai: Booking, Payments and Emails
 
-Page: `/dubai-summit` (linked in the header as **Dubai 2026**). Event, price and
+Page: `/dubai-summit` (linked in the header as **Dubai 2027**). Event, price and
 package details live in `src/lib/dubai-summit.ts`; change them there and both
 the page and the amount charged update together.
 
@@ -26,7 +26,7 @@ Emails sent per booking:
 - **Team notification** (to `BOOKING_NOTIFICATION_EMAILS` in the script) with
   every field, reply-to set to the delegate.
 
-Every paid booking is also a row in the **UES 2026 Dubai Bookings** Google Sheet.
+Every paid booking is also a row in the **UES 2027 Dubai Bookings** Google Sheet.
 
 ## Where the data lives
 
@@ -34,7 +34,7 @@ The website itself has no database and keeps nothing on its server. Booking data
 
 | Where | What | How to find it |
 |---|---|---|
-| Google Sheet **UES 2026 Dubai Bookings** | One row per paid booking: Booking ID, delegate details, travel dates, delegates, amount, Razorpay order/payment IDs | Google Drive of the account that owns the Apps Script. The link is printed in the Apps Script log when `setupBookings` runs |
+| Google Sheet **UES 2027 Dubai Bookings** | One row per paid booking: Booking ID, delegate details, travel dates, delegates, amount, Razorpay order/payment IDs | Google Drive of the account that owns the Apps Script. The link is printed in the Apps Script log when `setupBookings` runs |
 | Razorpay Dashboard | Every order and payment, including failed or abandoned ones. Delegate details are attached as order **Notes** | Dashboard → Transactions → Orders / Payments |
 | Email inboxes | Team notification per booking (`BOOKING_NOTIFICATION_EMAILS`), delegate confirmation in the delegate's inbox | Gmail of those addresses |
 

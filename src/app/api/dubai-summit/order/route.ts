@@ -36,7 +36,7 @@ export async function POST(req: Request) {
       currency: dubaiSummit.currency,
       receipt,
       notes: {
-        event: "UES 2026 Dubai",
+        event: "UES 2027 Dubai",
         full_name: clip(b.fullName),
         email: clip(b.email),
         phone: clip(b.phone),

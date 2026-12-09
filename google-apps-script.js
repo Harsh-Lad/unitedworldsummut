@@ -34,11 +34,11 @@ const SHEET_NAME = "UWS Contact Submissions";
 const EMAIL_SUBJECT = "UWS 2027 — New Contact Form Submission";
 
 // Dubai summit bookings
-const BOOKING_SHEET_NAME = "UES 2026 Dubai Bookings";
+const BOOKING_SHEET_NAME = "UES 2027 Dubai Bookings";
 // Comma-separated list of team inboxes that get a copy of every paid booking.
 const BOOKING_NOTIFICATION_EMAILS = "info@unitedworldsummit.com,info@unitedgateone.com";
 const BOOKING_REPLY_TO = "info@unitedgateone.com";
-const BOOKING_SENDER_NAME = "United Economic Summit 2026";
+const BOOKING_SENDER_NAME = "United Economic Summit 2027";
 const BOOKING_HEADERS = [
   "Booking ID", "Timestamp", "Status", "Full Name", "Email", "Phone",
   "Organisation", "Designation", "City", "Departure City", "Arrival Date",
@@ -115,7 +115,7 @@ function testBookingEmails() {
     arrivalDate: "2027-01-02",
     delegates: 1,
     additionalDelegates: "",
-    event: "United Economic Summit 2026 (Dubai Edition)",
+    event: "United Economic Summit 2027 (Dubai Edition)",
     eventDates: "2nd January 2027 to 30th January 2027",
     eventCity: "Dubai, United Arab Emirates",
   };
@@ -381,7 +381,7 @@ function emailShell(title, subtitle, inner) {
       <div style="height:4px;background:#d4a73d;"></div>
       <div style="padding:28px 28px 8px;">${inner}</div>
       <div style="padding:20px 28px 28px;text-align:center;color:#9ca3af;font-size:12px;line-height:1.6;">
-        United Economic Summit 2026 · Dubai · 2nd January 2027 to 30th January 2027<br>
+        United Economic Summit 2027 · Dubai · 2nd January 2027 to 30th January 2027<br>
         Organised by United Gate One · Media Partner: Bharat 24<br>
         <a href="mailto:${BOOKING_REPLY_TO}" style="color:#a01118;">${BOOKING_REPLY_TO}</a>
       </div>
@@ -400,7 +400,7 @@ function sendBookingConfirmation(b) {
     <p style="color:#1f2937;font-size:15px;margin:0 0 12px;">Dear ${esc(b.fullName)},</p>
     <p style="color:#4b5563;font-size:14px;line-height:1.7;margin:0 0 20px;">
       Thank you for registering. Your payment has been received and your place at the
-      <strong>United Economic Summit 2026, Dubai</strong> is confirmed.
+      <strong>United Economic Summit 2027, Dubai</strong> is confirmed.
     </p>
     <div style="background:#fdf5e6;border:1px solid #f5dba6;padding:16px 18px;margin:0 0 20px;">
       <p style="margin:0;color:#9a7417;font-size:11px;letter-spacing:2px;text-transform:uppercase;">Booking ID</p>
@@ -423,7 +423,7 @@ function sendBookingConfirmation(b) {
       <li>Return air ticket</li>
       <li>2 nights / 3 days stay at a 4 or 5 star hotel</li>
       <li>Dubai city tour and desert safari</li>
-      <li>United Economic Summit 2026 entry</li>
+      <li>United Economic Summit 2027 entry</li>
     </ul>
     <h3 style="color:#a01118;font-size:15px;margin:26px 0 10px;">What happens next</h3>
     <p style="color:#4b5563;font-size:14px;line-height:1.7;margin:0 0 20px;">
@@ -436,11 +436,11 @@ function sendBookingConfirmation(b) {
     to: b.email,
     replyTo: BOOKING_REPLY_TO,
     name: BOOKING_SENDER_NAME,
-    subject: "Booking Confirmed: United Economic Summit 2026, Dubai (" + b.bookingId + ")",
-    htmlBody: emailShell("Booking Confirmed", "United Economic Summit 2026 · Dubai", inner),
+    subject: "Booking Confirmed: United Economic Summit 2027, Dubai (" + b.bookingId + ")",
+    htmlBody: emailShell("Booking Confirmed", "United Economic Summit 2027 · Dubai", inner),
     body:
       "Dear " + b.fullName + ",\n\n" +
-      "Your place at the United Economic Summit 2026, Dubai (2nd January 2027 to 30th January 2027) is confirmed.\n\n" +
+      "Your place at the United Economic Summit 2027, Dubai (2nd January 2027 to 30th January 2027) is confirmed.\n\n" +
       "Booking ID: " + b.bookingId + "\n" +
       "Travel dates: " + formatArrival(b.arrivalDate) + "\n" +
       "Delegates: " + b.delegates + "\n" +
@@ -485,7 +485,7 @@ function sendBookingNotification(b, source) {
     replyTo: b.email,
     name: BOOKING_SENDER_NAME,
     subject: "New Dubai booking " + b.bookingId + ": " + b.fullName + " (" + b.delegates + " pax, " + formatINR(b.amount) + ")",
-    htmlBody: emailShell("New Paid Booking", "UES 2026 Dubai · Delegate Desk", inner),
+    htmlBody: emailShell("New Paid Booking", "UES 2027 Dubai · Delegate Desk", inner),
     body:
       "New paid booking " + b.bookingId + "\n" +
       b.fullName + " | " + b.email + " | " + b.phone + "\n" +

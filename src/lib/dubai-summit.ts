@@ -1,12 +1,12 @@
 /**
- * United Economic Summit 2026 (Dubai) - single source of truth for event,
+ * United Economic Summit 2027 (Dubai) - single source of truth for event,
  * package and pricing details. Imported by both the page and the booking APIs,
  * so the amount charged on the server always matches what the page shows.
  */
 
 export const dubaiSummit = {
   slug: "dubai-summit",
-  name: "United Economic Summit 2026",
+  name: "United Economic Summit 2027",
   edition: "Dubai Edition",
   theme: "Igniting Global Possibilities into Opportunities",
   organiser: "United Gate One",
@@ -45,7 +45,7 @@ export const packageInclusions = [
   },
   {
     title: "Summit Entry",
-    description: "Entry to the United Economic Summit 2026, Dubai.",
+    description: "Entry to the United Economic Summit 2027, Dubai.",
     icon: "Ticket",
   },
 ] as const;
